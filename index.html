@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#153a37">
+<title>English_Quest · Tests y flashcards</title>
+<meta name="description" content="Practica tus propias colecciones de inglés con tests, tarjetas y pronunciación.">
+<link rel="stylesheet" href="style.css">
+<script defer src="default-decks.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar"><div class="top-inner"><button class="brand" data-action="home" aria-label="English_Quest, inicio"><span class="brand-icon">eq<span>.</span></span><span>English_Quest<small>STUDY &amp; TESTS</small></span></button><nav aria-label="Navegación principal"><button class="nav active" data-action="home">Tests</button><button class="nav" data-action="study">Tarjetas</button><button class="nav" data-action="decks">Colecciones</button><button class="nav" data-action="history">Progreso</button></nav></div></header>
+<main id="app" class="shell"></main>
+<input type="file" id="file-import" accept=".json,application/json" multiple hidden>
+<input type="file" id="backup-import" accept=".json,application/json" hidden>
+<div id="toast" class="toast" role="status" hidden></div>
+<footer class="footer">English_Quest <span>·</span> Tu espacio de práctica</footer>
+</body></html>

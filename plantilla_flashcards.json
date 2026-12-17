@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "casa-a2-ejemplo",
+  "title": "Casa y hogar A2 (ejemplo)",
+  "cards": [
+    {
+      "id": "casa-001",
+      "en": "Bookshelf",
+      "es": "Estantería",
+      "category": "Vocabulario",
+      "level": "A2",
+      "exampleEn": "The books are on the bookshelf.",
+      "exampleEs": "Los libros están en la estantería.",
+      "wordAudio": "",
+      "exampleAudio": ""
+    },
+    {
+      "id": "casa-002",
+      "en": "Desk lamp",
+      "es": "Lámpara de escritorio",
+      "category": "Vocabulario",
+      "level": "A2",
+      "exampleEn": "I turn on the desk lamp when I study.",
+      "exampleEs": "Enciendo la lámpara del escritorio cuando estudio.",
+      "wordAudio": "",
+      "exampleAudio": ""
+    }
+  ]
+}
